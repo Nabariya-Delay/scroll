@@ -1,3 +1,6 @@
+@charset "utf-8";
+@import url("https://fonts.googleapis.com/css2?family=Kiwi+Maru&display=swap");
+
 * {
     margin: 0;
     padding: 0;
@@ -8,14 +11,12 @@
     outline: none;
     appearance: none;
     color: inherit;
+    font-weight: normal;
 }
-/* ページ全体のスクロールについて書くときは基本的にこれでいいでしょう */
-/* htmlタグ、または:rootに、scroll-snap-typeを書く */
-/* yというのは縦方向という意味 */
-/* html以外の一部のスクロール要素に書くときはoverflow: autoなどを使いスクロールが可能なものと明示する必要がある。 */
 :root {
     scroll-behavior: smooth;
     scroll-snap-type: y mandatory;
+    font-family: "Kiwi Maru", serif;
 }
 header {
     position: sticky;
@@ -103,6 +104,13 @@ section {
 #section3 .box {
     display: none;
 }
+#section3 h1 {
+    font-size: 3rem;
+    color: #eee;
+}
+#section4 {
+    color: #eee;
+}
 
 .scroll {
     display: flex;
@@ -144,6 +152,9 @@ section {
     }
     #section3 .box {
         display: block;
+    }
+    #section3 h1 {
+        display: none;
     }
     .box {
         width: 80%;
